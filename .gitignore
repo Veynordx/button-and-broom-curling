@@ -1,0 +1,8 @@
+kit/
+transcripts/
+transcripts.tar.gz
+out/
+.env
+node_modules/
+agent.json
+wallet.json
